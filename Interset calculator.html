@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="interst calculator.css">
+    <title>Interest Calculator</title>
+</head>
+<body>
+    <div class="header">
+        <h1>
+            Interest Calculator
+        </h1>
+    </div>
+    <div class="I-calculator">
+        <div class="runner">
+            <label for="">Enter Amount</label><br>
+            <input type="text" placeholder="Enter the amount" id="amount">
+        </div>
+        <div class="runner">
+            <label for="">Enter the Interest</label><br>
+            <input type="text" id="interest">
+        </div>
+        <div class="runner" id="time">
+            <div class="period1">
+                <label for="">Time of Amount Taken</label><br>
+                <input type="date" name="" id="Start_date">
+            </div>
+            <div class="period1">
+                <label for="">Current Date</label><br>
+                <input type="date" name="" id="today">
+            </div>
+        </div>
+        <button  onclick="interest_Calculate" id="btn">Calculate</button>
+        <div class="result">
+            
+        </div>
+    </div>
+    <script src="interest calculator.js"></script>
+</body>
+</html>
